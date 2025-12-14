@@ -1,0 +1,34 @@
+HW 2 Project
+
+Key:
+CH = Cashier
+CU = Customer
+CO = Computer
+
+Make a POS framework.
+
+ INPUTS:
+  - Item Name
+  - Item Quantity
+  - Item Price
+  - Payment Type (Card/Cash)
+
+ OUTPUTS:
+  - Change for CH (in bill/coin quantity)
+  - Receipt for CU (Subtotal + Total, Amount/type paid, Change given)
+
+ ORDER:
+  1. Computer waits for items from CH.
+  1. CH inputs items.
+    - loops 1 until 'done' button pressed.
+    - Updates screen with current subtotal/total.
+  2. CO asks CU for payment type.
+  2. CU inputs Card/Cash.
+    - If Card: Move to 5.
+    - If Cash: Move to 3.
+  3. CO asks CU to insert Cash.
+  3. CU inputs Cash.
+    - loops 3 until enough Cash has been inserted.
+    - updates with how much is owed.
+  4. CO shows CH how much change is needed.
+  5. CO shows CU final receipt (listed in OUTPUTS).
